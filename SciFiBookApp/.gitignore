@@ -1,0 +1,28 @@
+# Build directories
+build/
+target/
+out/
+
+# IDE files
+.settings/
+.project
+.classpath
+.metadata/
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Database files
+*.db
+*.sqlite
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
